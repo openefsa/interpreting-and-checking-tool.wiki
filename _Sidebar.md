@@ -6,7 +6,7 @@
   * [First Configuration](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/First-Configuration)
 * [Main Components](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Main-Components)
   * [Decode Command](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Decode-Button)
-  * [Clean All Command]()
+  * [Clean All Command](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Clean-All-Button)
   * [Data Results]()
 * [Update MTX Catalogue]()
 * [FAQ]()
