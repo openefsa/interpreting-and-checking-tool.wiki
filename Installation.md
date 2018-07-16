@@ -21,16 +21,14 @@ In order to install the tool correctly, you must have a properly functioning cat
 
 ![](images/4.png)
 
-5. Now we have everything ready for completing the installation of the ICT. Let’s click on 
+5. Now we have everything ready for completing the installation of the ICT. Let’s click on T**ools → Install ICT** which will make to appear a new message like the one bellow.
 
 ![](images/5.png)
 
-6. Tools → Install ICT which will make to appear a new message like the one bellow.
+7. After pressing the ok button the installation process will start extracting all the content of the folder. When the process will finish we can verify if the installation was completely done by checking the presence of the ICT.xlsm file instead of the utils folder.  
 
 ![](images/6.png)
 
-7. After pressing the ok button the installation process will start extracting all the content of the folder. When the process will finish we can verify if the installation was completely done by checking the presence of the ICT.xlsm file instead of the utils folder.  
+8. Now restart the Catalogue browser so to let it to refresh its content. You will notice two additional buttons under the tools menu the Update ICT db and the Launch ICT buttons (refer to the Catalogue Browser guide for more information). 
 
 ![](images/7.png)
-
-8. Now restart the Catalogue browser so to let it to refresh its content. You will notice two additional buttons under the tools menu the Update ICT db and the Launch ICT buttons (refer to the Catalogue Browser guide for more information). 
