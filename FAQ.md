@@ -12,4 +12,4 @@ Probably you moved the tool in a different path! The tool should reside inside t
 
 ### Why I receive old information after the decode process?
 Make sure you upload the MTX catalogue used by the Interpreting and checking tool. This could be done manually from the catalogue browser under **Tools -> Update ICT db**, or automatically by accepting the message which will appear after clicking on the download button which appears when a new update of the catalogue is available. 
-**Be sure that you restart the tool after performing a database update. **
+**Be sure that you restart the tool after performing a database update.**
