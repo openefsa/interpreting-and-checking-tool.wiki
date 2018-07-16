@@ -8,5 +8,5 @@
   * [Decode Command](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Decode-Button)
   * [Clean All Command](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Clean-All-Button)
   * [Data Results](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Data-Results)
-* [Update MTX Catalogue]()
+* [Update MTX Catalogue](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Update-MTX-catalogue)
 * [FAQ]()
