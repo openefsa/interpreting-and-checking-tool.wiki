@@ -1,0 +1,7 @@
+
+#How to update the MTX catalogue
+Always updates the ICT’s database when there is a new version of the MTX catalogue in the catalogue browser. This operation is automated by the program when you accept the various messages that appear after pressing the download button (see the catalogue browser guide for more information).
+The MTX catalogue used by the tool can also be updated manually by pressing the Update ICT db button under the Tools drop-down list in the main menu.
+ 
+
+_Note that after updating the catalogue, the Interpreting and checking tool must be restarted so that the last information required for decoding can be used._
