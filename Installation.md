@@ -1,0 +1,21 @@
+# Installation
+
+The decoding tool has been completely redesigned to fit his big brother, the catalogues browser. In fact, unlike previous versions, which saw the tool as a volatile element compared to the browser, with the latest one, namely 1.2.5, the tool has become a kind of add-on for the catalogues browser. This means that the main program shares parts of it with the tool which will use them for performing decodifications of the FoodEx2 code.
+	
+In order to install the tool correctly, you must have a properly functioning catalogue browser; then the following steps must be followed:
+
+1. Open the Catalogue Browser and download the latest version of the MTX catalogue (since it is the only catalogue which works with the Interpreting and checking tool). Be sure that the catalogue was correctly opened by checking its name into the main label page. 
+
+2. From the main menu under “tools” click on the “Install ICT” item. 
+
+3. This command will generate a prompt message which will ask to directly download or not the tool.  
+
+4. By clicking the ok button an automatic download will start using your default browser. When the download is finished extract the content of the zip file into the main folder of the Catalogue Browser. 
+
+5. Now we have everything ready for completing the installation of the ICT. Let’s click on 
+
+6. Tools → Install ICT which will make to appear a new message like the one bellow.
+
+7. After pressing the ok button the installation process will start extracting all the content of the folder. When the process will finish we can verify if the installation was completely done by checking the presence of the ICT.xlsm file instead of the utils folder.  
+
+8. Now restart the Catalogue browser so to let it to refresh its content. You will notice two additional buttons under the tools menu the Update ICT db and the Launch ICT buttons (refer to the Catalogue Browser guide for more information). 
