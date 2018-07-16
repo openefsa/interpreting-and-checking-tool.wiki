@@ -6,6 +6,8 @@ In order to install the tool correctly, you must have a properly functioning cat
 
 1. Open the Catalogue Browser and download the latest version of the MTX catalogue (since it is the only catalogue which works with the Interpreting and checking tool). Be sure that the catalogue was correctly opened by checking its name into the main label page. 
 
+![](file:///C:/Users/shahaal/Desktop/Images/1.png)
+
 2. From the main menu under “tools” click on the “Install ICT” item. 
 
 3. This command will generate a prompt message which will ask to directly download or not the tool.  
