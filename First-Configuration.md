@@ -6,3 +6,4 @@ In the second case instead, once you go to the main folder, just double-click on
 
 Note that after launching the tool it is required to wait until the database and other structures are loaded in memory.
 
+![](images/8.png)
