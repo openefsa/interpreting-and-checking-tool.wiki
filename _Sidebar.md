@@ -4,7 +4,7 @@
 * [Requirements](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Requirements)
 * [Installation](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Installation)
   * [First Configuration]()
-* [Main Components]()
+* [Main Components](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Main-Components)
   * [Decode Command]()
   * [Clean All Command]()
   * [Data Results]()
