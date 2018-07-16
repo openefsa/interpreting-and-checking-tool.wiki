@@ -1,6 +1,6 @@
 # Requirements
 
-* **Catalogue browser**: Install the catalogue browser for your operating system following the published guide on the EFSA’s web page or in the git hub platform under the openefsa public repository.
+* **Catalogue browser**: Install the catalogue browser for your operating system following the published guide on the EFSA’s web page or in the GitHub platform under the [openefsa](https://github.com/openefsa/catalogue-browser/wiki) public repository.
 
 * **File extraction program**: needed to extract the content of the tool (e.g. 7zip, WinRAR etc.).
 
