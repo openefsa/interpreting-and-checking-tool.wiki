@@ -1,4 +1,4 @@
-
+![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 # Decode
 Press the decoder button if you want to decode the foodex2 records entered under column “FoodEx2”. This command calls a complex method that generates all the information that will complete the table starting from the written code. 
