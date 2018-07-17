@@ -1,34 +1,60 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-# New features and Improvements
+# Latest changes and improvements
+
+***
+
 ### version 1.2.5 (BETA)
-* New fixed minimum size for the search panel in the main page.
-* Added dynamic focus between the tree section and the search results, just move the mouse on the specific section and scroll.
-* Added forced focus on the search field so to don't loose it when moving the mouse through the various sections.
-* Added the auto-selection ability with a single click (or ctrl+a) for the text fields present under the term definition panel and the search field.
-* Added Interpreting and checking tool functions under the tools drop down item in the main menu:
-  * Install ICT: automatically download, if not present, or install the Interpreting and checking tool
-  * Update ICT db: extract the MTX catalogue and manage it in a custom way for the ICT. The result is a lighter (because it cuts off useless data) and update excel file (because it use the catalogue used by the Catalogue browser) in compare with the previous version. 
-  * Launch ICT: launch the Interpreting and checking tool directly from the Catalogue browser without needed to open it from the specific installation path.
-* Added the ability to directly open the descriptive window for a specific term in the tree panel by simply duble clicking on it.
-* Modified some behaviors following the common standard (such as, "x" to close the window and "ok" to continue the operation).
-* Ability to remove parent terms if adding facet terms which are child of them (when describing a term).
-* Solved UI inconsistency:
-  * New reorganized descriptive window
-    * New composite for the buttons
-    * Removed useless code and the close button
-  * New background color
-  * Used a standard window information for all the voices under the about main menu drop down list.
-* New "View EFSA browser release notes" voice under the about main menu. It is useful to know everytime what is new with the latest version.
-* Auto update the version number of the release notes based on the configuration file.
-* Fixed the recreation of a parent term if adding a facet inside another group of facet (descriptive window).
-* Fixed a bug which causes the program to crash if a user tries to close it before the catalogue was completely loaded.
-* Fixed a bug which was permitting to continue the export operation (from main menu) even if the close button was pressed.
-* Removed different bugs and warnings from the source code.
+* Added the ability to install the Interpreting and Checking tool directly from the Catalogue browser.
+* Added the ability to automatically create all the needed folders and files if they are not present into the main folder of the Catalogue Browser.
+* Now the tool is able to work for both the 32/64 bit architecture.
+* New ability to auto update the Interpreting and Checking tool database when a download of the new version of the opened MTX catalogue (in the Catalogue browser) is performed.
+* Auto download the ICT in the Catalogue browser main folder (if trying to press the Install ICT button).
+* New ability to launche the ICT from the Catalogue browser.
+* Small changes to the command line shell.
+
+***
 
 ### version 1.2.4
-* New release notes window when an update occurs
-* Ability to surf the main page even if other pages are opened (useful especially from the descriptive window).
-_Note that in some particular windows the user is not able to surf the main one._
-* New back and forward buttons (removed)
-* New goto voice from the term information panel (removed)
+* Resolved concurrency errors occurring while performing an Export/Upload of the Interpreting and Checking Tool's database.
+* New Error detection in the business rules, with a result of a new "ERROR" message under the risk column.
+* Cleaned Business Rules source code (libraries and other useless classes).
+
+***
+
+### version 1.2.3
+* New reorganization of the installation process, the tool and the files used by it will be enclosed in a single zip file  which will be part of the Catalogue browser main folder.
+* Add the ability to auto setting the various paths of the files used by the tool (so the configuration page has been completely removed).
+* New ability to launch the Interpreting and checking tool while the Catalogue browser is running, resolving the concurrency problems encountered with the previous versions.
+* New error messages.
+
+***
+
+### version 1.2.2
+* Recreation and simplification of the business rules source code used by the Interpreting and Checking Tool.
+* Added the ability to find a code wrong structured.
+* Removed useless data columns from the FoodEx2 file (~50% lighter and faster to load in memory) and updated the export algorithm for it.
+* New columns order for both the tool and the Foodex2 file.
+* Resolved a bug where the values where passed by reference with a result of missing values after the analysis (now they are passed by values).
+
+***
+
+### version 1.2.1
+* Removed useless columns from the main sheet.
+* New algorithm which stop to compute a code if wrong written (less time consuming).
+* New Colors and design buttons.
+* New reorganization of the main program through modules (Modularity pattern).
+* Speed improvements during the decodification process (222% faster then the previous version).
+* Added the ability to return the original background and font color (if changed) when the clean all button is pressed.
+* New code comments.
+
+***
+
+### version 1.2.0
+* New memory management (no more crashes when trying to codify a lot of records)
+* Automatic  records counter (no need to write the total number of inserted records)
+* Data loaded in memory just during the launch time ( not every time the decode process is performed).
+* New clean and reorganized layout
+* New clear all button, which clean all the data results from the table.
+* New information message with an estimation time when trying to decode more then 5000 records.
+ 
