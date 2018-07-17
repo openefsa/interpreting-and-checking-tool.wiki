@@ -19,7 +19,7 @@
     * Removed useless code and the close button
   * New background color
   * Used a standard window information for all the voices under the about main menu drop down list.
-* New "View EFSA browser release notes" voice under the about main menu. It is useful to know everytime what is new with the new version.
+* New "View EFSA browser release notes" voice under the about main menu. It is useful to know everytime what is new with the latest version.
 * Auto update the version number of the release notes based on the configuration file.
 * Fixed the recreation of a parent term if adding a facet inside another group of facet (descriptive window).
 * Fixed a bug which causes the program to crash if a user tries to close the program before the catalogue was completely loaded.
