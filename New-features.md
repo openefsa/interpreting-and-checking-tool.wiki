@@ -9,9 +9,8 @@
 * Added the ability to automatically create all the needed folders and files if they are not present into the main folder of the Catalogue Browser.
 * Now the tool is able to work for both the 32/64 bit architecture.
 * New ability to auto update the Interpreting and Checking tool database when a download of the new version of the opened MTX catalogue (in the Catalogue browser) is performed.
-* Auto download the ICT in the Catalogue browser main folder (if trying to press the Install ICT button).
-* New ability to launche the ICT from the Catalogue browser.
-* Small changes to the command line shell.
+* Auto download the ICT if trying to press the Install ICT button from the Catalogue browser (note that the zip file and the ICT folders should not be present into the main folder of the Catalogue browser).
+* New ability to launch the ICT from the Catalogue browser.
 
 ***
 
