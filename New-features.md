@@ -22,11 +22,13 @@
 * New "View EFSA browser release notes" voice under the about main menu. It is useful to know everytime what is new with the latest version.
 * Auto update the version number of the release notes based on the configuration file.
 * Fixed the recreation of a parent term if adding a facet inside another group of facet (descriptive window).
-* Fixed a bug which causes the program to crash if a user tries to close the program before the catalogue was completely loaded.
-* Fixed a bug which was continuing the export operation (from main menu) even if the close button was pressed.
+* Fixed a bug which causes the program to crash if a user tries to close it before the catalogue was completely loaded.
+* Fixed a bug which was permitting to continue the export operation (from main menu) even if the close button was pressed.
 * Removed different bugs and warnings from the source code.
 
 ### version 1.2.4
 * New release notes window when an update occurs
 * Ability to surf the main page even if other pages are opened (useful especially from the descriptive window).
 _Note that in some particular windows the user is not able to surf the main one._
+* New back and forward buttons (removed)
+* New goto voice from the term information panel (removed)
