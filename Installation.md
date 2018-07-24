@@ -22,6 +22,6 @@ Note that in this step it is required to have an Internet connection so to downl
 
 ![](images/4.png)
 
-5. Now we have everything ready! I will be possible to notice two more buttons under the tools menu the **Update ICT db** and the **Launch ICT** (refer to the [Catalogue Browser guide](https://github.com/openefsa/catalogue-browser/wiki) for more information). 
+5. Now we have everything ready! It will be possible to notice two additional buttons under the tools menu: the **Update ICT db** and the **Launch ICT** (refer to the [Catalogue Browser guide](https://github.com/openefsa/catalogue-browser/wiki) for more information). 
 
 ![](images/7.png)
