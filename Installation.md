@@ -9,15 +9,16 @@ In order to install the tool correctly, you must have a properly functioning cat
 
 ![](images/1.png)
 
-2. From the main menu click on “tools” click on the **Tools → Install ICT** item. 
+2. From the main menu click on “tools” click on the **Tools → Download and Install ICT** item. 
 
 ![](images/2.png)
 
-3. This command will generate a prompt message which will ask to directly download or not the tool.  
+3. This command will generate a prompt message which will ask to continue or not with the installation of the tool.
+Note that in this step the Internet connection must be available. 
 
 ![](images/3.png)
 
-4. By clicking the ok button an automatic download will start using your default browser. When the download is finished extract the content of the zip file into the main folder of the Catalogue Browser. 
+4. By clicking the ok button an automatic installation of the tool will start by performing the download first from the GitHub platform, followed by the extraction of it and then the set up of all the files inside the main folder of the catalogue browser.
 
 ![](images/4.png)
 
