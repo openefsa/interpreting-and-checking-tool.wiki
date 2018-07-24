@@ -22,14 +22,6 @@ Note that in this step the Internet connection must be available.
 
 ![](images/4.png)
 
-5. Now we have everything ready for completing the installation of the ICT. Let’s click on **Tools → Install ICT** which will make to appear a new message like the one bellow.
-
-![](images/5.png)
-
-7. After pressing the ok button the installation process will start extracting all the content of the folder. When the process will finish we can verify if the installation was completely done by checking the presence of the ICT.xlsm file instead of the utils folder.  
-
-![](images/6.png)
-
-8. Now **restart the Catalogue browser **so to let it to refresh its content. You will notice two additional buttons under the tools menu the **Update ICT db** and the **Launch ICT** buttons (refer to the [Catalogue Browser guide](https://github.com/openefsa/catalogue-browser/wiki) for more information). 
+5. Now we have everything ready! I will be possible to notice two more buttons under the tools menu the **Update ICT db** and the **Launch ICT** (refer to the [Catalogue Browser guide](https://github.com/openefsa/catalogue-browser/wiki) for more information). 
 
 ![](images/7.png)
