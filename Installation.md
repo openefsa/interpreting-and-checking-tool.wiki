@@ -14,7 +14,7 @@ In order to install the tool correctly, you must have a properly functioning cat
 ![](images/2.png)
 
 3. This command will generate a prompt message which will ask to continue or not with the installation of the tool.
-Note that in this step the Internet connection must be available. 
+Note that in this step it is required to have an Internet connection so to download the tool zip file from the GitHub platform. 
 
 ![](images/3.png)
 
