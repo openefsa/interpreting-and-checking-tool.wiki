@@ -3,7 +3,7 @@
 * [Disclaimer](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Disclaimer)
 * [Requirements](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Requirements)
 * [Installation](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Installation)
-  * [First Configuration](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/First-Configuration)
+* [First Configuration](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/First-Configuration)
 * [Main Components](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Main-Components)
   * [Decode Command](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Decode-Button)
   * [Clean All Command](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Clean-All-Button)
