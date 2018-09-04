@@ -1,6 +1,5 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-# Frequently asked questions
 ### I cannot open the Interpreting and checking tool. Why?
 Make sure you have correctly installed the Catalogue browser first and then the Interpreting and checking tool following this guide.
 
