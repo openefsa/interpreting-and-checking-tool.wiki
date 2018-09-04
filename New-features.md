@@ -4,7 +4,7 @@
 
 ***
 
-### version 1.2.5 (BETA)
+### version 1.2.5
 * Added the ability to install the Interpreting and Checking tool directly from the Catalogue browser.
 * Added the ability to automatically create all the needed folders and files if they are not present into the main folder of the Catalogue Browser.
 * Now the tool is able to work for both the 32/64 bit architecture.
