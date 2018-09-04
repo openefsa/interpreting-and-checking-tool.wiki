@@ -5,7 +5,7 @@ The decoding tool has been completely redesigned to fit his big brother, the cat
 	
 In order to install the tool correctly, you must have a properly functioning catalogue browser; then the following steps must be followed:
 
-1. Open the Catalogue Browser and download the latest version of the MTX catalogue (since it is the only catalogue which works with the Interpreting and checking tool). Be sure that the catalogue was correctly opened by checking its name into the main label page. 
+1. Open the Catalogue Browser and download the latest version of the MTX(FoodEx2 Matrix) catalogue (since it is the only catalogue which works with the Interpreting and checking tool). Be sure that the catalogue was correctly opened by checking its name into the main label page. 
 
 ![](images/1.png)
 
