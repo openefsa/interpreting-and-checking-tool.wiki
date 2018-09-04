@@ -1,9 +1,5 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-# Latest changes and improvements
-
-***
-
 ### version 1.2.5
 * Added the ability to install the Interpreting and Checking tool directly from the Catalogue browser.
 * Added the ability to automatically create all the needed folders and files if they are not present into the main folder of the Catalogue Browser.
