@@ -3,7 +3,7 @@
 The tool allows you to generate information necessary to check the correctness of alphanumeric codes generated using the Catalgoue browser.
 The information are automatically inserted by the tool under the columns with grey background when triggered the decoding function with the 'Decode' button. The other columns, those with a white background, require input from the user.
 
-![](images/11.png)
+![](images/11.PNG)
 
 In detail, starting from the columns that require input from the user (those with a white background) we find:
 * **Text information (not mandatory):** this column can be used as a free column in which we can insert any additional information. Note that all information entered under this column are not analysed by the tool
