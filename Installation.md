@@ -1,10 +1,11 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-The decoding tool has been completely redesigned to fit his big brother, the catalogues browser. In fact, unlike previous versions, which saw the tool as a volatile element compared to the browser, with the latest one, namely 1.2.5, the tool has become a kind of add-on for the EFSA's Catalogues browser. This means that the main program shares parts of it with the tool which will use them for performing decodifications of the FoodEx2 code.
+The decoding tool has been completely redesigned to fit his big brother, the Catalogue browser. In fact, unlike previous versions, which saw the tool as a volatile element compared to the browser, with the latest one, namely 1.2.5, the tool has become an add-on for the EFSA's Catalogues browser. This means that the main program shares parts of it with the tool which will use them for performing decodifications of the FoodEx2 code.
 	
-In order to install the tool correctly, you must have a properly functioning catalogue browser; then the following steps must be followed:
+In order to install the tool correctly, you must have the Catalogue browser installed on your computer (refer to [Requirements](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Requirements)for more information).
 
-1. Open the Catalogue Browser and download the latest version of the MTX(FoodEx2 Matrix) catalogue (since it is the only catalogue which works with the Interpreting and checking tool). Be sure that the catalogue was correctly opened by checking its name into the main label page. 
+1. Open the Catalogue Browser and download the latest version of the MTX(FoodEx2 Matrix) catalogue (**currently it is the only catalogue compatible with the Interpreting and checking tool**).
+Be sure that the catalogue was correctly opened by checking its name into the main label page. 
 
    ![](images/1.png)
 
