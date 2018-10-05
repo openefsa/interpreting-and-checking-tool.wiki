@@ -8,7 +8,7 @@ oaymwEZCPYBEIoBSFXyq4qpAwsIARUAAIhCGAFwAQ==&amp;rs=AOn4CLAZbPs5K_ZFsNO0m9DDOenRe
   </a>
 
 
-+ The FoodEx2 classification system and guidance on its harmonised use Part 1 26 September 2018 </p>
++ The FoodEx2 classification system and guidance on its harmonised use Part 1 26 September 2018
   <a href="https://www.youtube.com/watch?v=yicnB90Lx9s">
 <img id="img" class="style-scope yt-img-shadow" alt="" width="210" 
 src="https://i.ytimg.com/vi/yicnB90Lx9s/hqdefault.jpg?sqp=- 
