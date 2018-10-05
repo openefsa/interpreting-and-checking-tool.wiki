@@ -1,4 +1,26 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In this section of the tool are displayed all the information of the codes present under the column “FoodEx2” after the decoding operation is performed. Always pay attention to the “Warning” and “Risk” columns that allow identifying whether or not a code is correct. 
-In case of incorrect or not found term modify the code and restart the decoding process with the Decode button.
+The tool allows you to generate information necessary to check the correctness of alphanumeric codes generated using the Catalgoue browser.
+The information are automatically inserted by the tool under the columns with grey background. The other columns, those with a white background, require input from the user.
+
+In detail, starting from the columns that require input from the user (those with a white background) we find:
+* Text information (not mandatory): this column can be used as a free column in which we can insert any additional information. Note that all information entered under this column are not analysed by the tool
+* FoodEx2 (mandatory): in this column the alphanumeric codes generated with the Catalogue browser should be inserted. When the decoding function is activated, all the records are analysed in order to fill the grey background columns with the related information.
+
+Instead, the columns automatically filled by the tool (these with grey colour) are the following:
+* Re-coded: detailed description of the code in English
+* Corex: this column shows the field of the FoodEx2 catalogue that records the role of each food group in data reporting
+* Statef: this column shows the  field  of  the  FoodEx2  catalogue that records the  position  in the  food  chain  and  the  type  of  complexity  of  each  food  group (state of food)
+* Risk: in this column the correctness of the code inserted is indicated using one of the following color:
+* * Green: the code is correct (can be submitted)
+* * Yellow: the code is correct but needs attention on the facets (can be submitted) 
+* * Red: the code is not correct (cannot be submitted)
+* * Grey: the code is incorrectly structured
+* Warnings: here are displayed all the information necessary to correct the source code ('FoodEx2'). Some examples are  information about the incorrect structure of the code, or the absence of this in the database.
+* FoodExOldcode: code conversion using the old SSD structure
+* BaseTerm+ImplicitFacets: allows us to display the composition of the code by dividing it into baseterm and implicit factes. Please note that the implicit facets are facets which are implicitly part of the baseterm but does are not visible. 
+* S12-ProdCode: Product Code with SSD1
+* S17-ProdTreat: Product Treatment with SSD1
+* S13-ProPesti: Product Pesticide with SSD1
+* S14-ProdText: Product text information with SSD1
+* Code before changes: display the code under the 'FoodEx2' column before the decoding process.
