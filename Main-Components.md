@@ -6,4 +6,4 @@ The most important components of the main sheet of the Interpretation and Checki
 
 ![](images/9.png)
 
-_Please note that with the new version 1.2.6 a new 'Info' button has been introduced on the top, which simply redirect to this documentation._
+_Please note that with the new version 1.2.6 a new 'Info' button has been introduced on the top which redirect to this documentation._
