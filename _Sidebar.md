@@ -10,5 +10,5 @@
   * [Data Results](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Data-Results)
 * [Update MTX Catalogue](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Update-ICT-database)
 * [Latest changes](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/New-features)
-* [Tutorials](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Tutorials)
+* [FoodEx2 System](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/FoodEx2-Classification-system)
 * [FAQ](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/FAQ)
