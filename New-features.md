@@ -14,7 +14,7 @@ If you want to upgrade now to the latest version available follow these steps:
 + Close the Catalogue browser and ICT
 + Delete the file ICT.xlsm in the root folder of the catalogue browser
 + From the 'app' folder remove the 'Check' and 'Interpreting_Tool' folders
-+ Reinstall the ICT as explained in the [Installation]() section.
++ Reinstall the ICT as explained in the [Installation](Installation) section.
     </h6>
 
 </blockquote>
