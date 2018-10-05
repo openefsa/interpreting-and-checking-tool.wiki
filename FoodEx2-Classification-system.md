@@ -1,4 +1,4 @@
-Check the tutorials on the usage of the FoodEx2 classification system on the youtube EFSA's Channel:
+For further information on the FoodEx2 classification system  check the youtube EFSA's Channel:
 
 + The FoodEx2 classification system and guidance on its harmonised use Part 2 03 October 2018 
 
