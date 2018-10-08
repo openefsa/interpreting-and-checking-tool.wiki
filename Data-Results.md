@@ -20,7 +20,7 @@ Instead, the columns automatically filled by the tool (these with grey colour) a
   * _Grey:_ the code is incorrectly structured
 * **Warnings:** here are displayed all the information necessary to correct the source code ('FoodEx2'). Some examples are  information about the incorrect structure of the code, or the absence of this in the database.
 * **FoodExOldcode:** code conversion using the old SSD structure
-* **BaseTerm+ImplicitFacets:** allows us to display the composition of the code by dividing it into baseterm and implicit factes. Please note that the implicit facets are facets which are implicitly part of the baseterm but does are not visible. 
+* **BaseTerm+ImplicitFacets:** allows us to display the composition of the code by dividing it into baseterm and implicit facets. Please note that the implicit facets are facets which are implicitly part of the baseterm but does are not visible. 
 * **S12-ProdCode:** Product Code with SSD1
 * **S17-ProdTreat:** Product Treatment with SSD1
 * **S13-ProPesti:** Product Pesticide with SSD1
