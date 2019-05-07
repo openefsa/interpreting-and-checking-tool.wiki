@@ -12,7 +12,7 @@ In detail, starting from the columns that require input from the user (those wit
 Instead, the columns automatically filled by the tool (these with grey colour) are the following:
 * **Re-coded:** detailed description of the code in English
 * **Corex:** this column shows the field of the FoodEx2 catalogue that records the role of each food group in data reporting
-* **Statef:** this column shows the  field  of  the  FoodEx2  catalogue that records the  position  in the  food  chain  and  the  type  of  complexity  of  each  food  group (state of food)
+* **Statef:** this is an attribute of each FoodEx2 code which indicates the level of the food group represented by the term in the food chain, appearing as type of term in the Catalogue browser. There are seven type of terms, namely Natural sources (n), Raw Primary Commodities (r), Raw Primary Commodities derivatives/ ingredients (d), Composite food simple (s), Composite food aggregated (c), Broad or mixed (g), Facets (f)
 * **Risk:** in this column the correctness of the code inserted is indicated using one of the following color:
   * _Green:_ the code is correct (can be submitted)
   * _Yellow:_ the code is correct but needs attention on the facets (can be submitted) 
