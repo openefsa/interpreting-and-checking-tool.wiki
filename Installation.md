@@ -8,19 +8,19 @@ Once the MTX (FoodEX2 Matrix) catalogue has been downloaded or imported, make su
 
    ![](images/mtx.jpg)
 
-2. From the main menu click on 'tools' and select the **Download and Install ICT** option.
+2. From the main menu click on 'tools' and select the **Install ICT** option.
 
-   ![](images/2.png)
+   ![](images/install.jpg)
 
 3. This command will generate a prompt message which will ask to continue or not with the installation of the tool.
 
    **Note that in this step it is required to have an Internet connection so to download the tool from the GitHub platform.**
 
-   ![](images/3.png)
+   ![](images/install_msg.jpg)
 
 4. If 'Yes' is clicked then the installation process will start by firstly downloading the tool from the GitHub followed by the extraction and the setup of all the files inside the Catalogue browser's main folder .
 
-   ![](images/4.png)
+   ![](images/install_load.jpg)
 
 5. Now we have everything ready! Click on the **Tools** drop-down list on the main menu of the Catalogue browser and then select the **Launch ICT** option for launching the tool (refer to the [Catalogue Browser guide](https://github.com/openefsa/catalogue-browser/wiki) for more information). 
 
