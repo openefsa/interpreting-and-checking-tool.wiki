@@ -26,3 +26,12 @@ Be sure that the catalogue was correctly opened by checking its name into the ma
 5. Now we have everything ready! It will be possible to notice two additional buttons under the tools menu: the **Update ICT db** and the **Launch ICT** (refer to the [Catalogue Browser guide](https://github.com/openefsa/catalogue-browser/wiki) for more information). 
 
    ![](images/7.png)
+
+
+
+<p align="right">
+   <a href="First-Configuration">Next</a>
+</p>
+<p align="right">
+   <a href="General-Tips">Previous</a>
+</p>
