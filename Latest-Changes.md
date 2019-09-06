@@ -90,5 +90,5 @@ If you want to upgrade now to the latest version available follow these steps:
    <a href="FAQ">Next</a>
 </p>
 <p align="right">
-   <a href="Latest-Changes">Previous</a>
+   <a href="Official-Guideline">Previous</a>
 </p>
