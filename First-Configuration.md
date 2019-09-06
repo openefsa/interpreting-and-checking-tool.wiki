@@ -6,7 +6,7 @@ _Please note that for **internal EFSA's users** that are using Windows 10 (or ab
 
 The latest version of the ICT is able to automatically setup all the properties related to the paths and the database without any user input. This is possible thanks to the ability of recognising the folder from which the tool has been launched.
 
-![](images/8.png)
+![](images/launch.jpg)
 
 
 <p align="right">
