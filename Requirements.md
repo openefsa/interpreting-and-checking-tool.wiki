@@ -9,7 +9,7 @@
 * **Microsoft Excel**: The Interpreting and Checking tool is based on Microsoft Excel and hence must be installed on your computer before continuing with the installation process.
 
 <p align="right">
-   <a href="Installation">Next</a>
+   <a href="General-Tips">Next</a>
 </p>
 <p align="right">
    <a href="Disclaimer">Previous</a>
