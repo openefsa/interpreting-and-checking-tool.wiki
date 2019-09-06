@@ -1,11 +1,10 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-After having installed the ICT correctly, it is possible to launch the tool by clicking on the 'Launch ICT' which can be found under the 'Tools' drop-down list; make sure that the MTX(FoodEx2 Matrix) catalogue is currently opened into the browser.
+After correctly installing the ICT, it will be possible to launch the tool directly from the Catalogue Browser by clicking on the Tools drop-down list and then select the Launch ICT option. This command will allow you to launch the ICT directly from the browser.
 
-Please note that it is also possible to launch the tool without having the Catalogue browser open, by double clicking on the ICT.xlsm file which is situated in the main folder of the browser. 
-_Tip: create a shortcut of the tool so to avoid to enter to the Catalogue browser's main folder._
+_Please note that for **internal EFSA's users** that are using Windows 10 (or above) the ICT.xlsm file is located in the following path: "C:\Users\your_username\AppData\Local\EFSA_Catalogue_browser_x64\Interpreting_Tool\"_
 
-After launching the tool, it is required to wait few seconds so to let the tool to load the database and other structures in memory, since these will be used by the tool for performing the various analysis.
+The latest version of the ICT is able to automatically setup all the properties related to the paths and the database without any user input. This is possible thanks to the ability of recognising the folder from which the tool has been launched.
 
 ![](images/8.png)
 
