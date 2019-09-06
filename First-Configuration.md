@@ -8,3 +8,11 @@ _Tip: create a shortcut of the tool so to avoid to enter to the Catalogue browse
 After launching the tool, it is required to wait few seconds so to let the tool to load the database and other structures in memory, since these will be used by the tool for performing the various analysis.
 
 ![](images/8.png)
+
+
+<p align="right">
+   <a href="Official-Guideline">Next</a>
+</p>
+<p align="right">
+   <a href="Installation">Previous</a>
+</p>
