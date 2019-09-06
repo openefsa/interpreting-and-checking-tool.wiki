@@ -1,5 +1,18 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
+### version 1.2.7
+
+* Fixed various bugs related with some variables which were not updated in loop resulting on showing previous base term information
+* Modifications and optimizations to the BR
+* New progress bar in command line which print just the percentage of the data analysis (better performance)
+* Other optimizations to the jar file (like the split of the Business rules from the rest of the code)
+* New arrangements of the columns
+* Error risk now appear if facet which doesn’t belong to the selected group id is selected
+* Fixed bug which was not interpreting the same code if this was appearing multiple times
+* Added help and release notes spreadsheet pages
+* The UI is now refreshing only when the term analysis is finished (better performance)
+* Other performance improvements
+
 ### version 1.2.6
 
 * Fixed a bug in which the same base term code was reused for all records (only when deprecated code was present)
