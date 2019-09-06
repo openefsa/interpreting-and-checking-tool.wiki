@@ -1,1 +1,0 @@
-European Food Safety Authority
