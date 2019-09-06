@@ -22,10 +22,6 @@ Once the MTX (FoodEX2 Matrix) catalogue has been downloaded or imported, make su
 
    ![](images/install_load.jpg)
 
-5. Now we have everything ready! Click on the **Tools** drop-down list on the main menu of the Catalogue browser and then select the **Launch ICT** option for launching the tool (refer to the [Catalogue Browser guide](https://github.com/openefsa/catalogue-browser/wiki) for more information). 
-
-   ![](images/launch.jpg)
-
 
 
 <p align="right">
