@@ -6,7 +6,7 @@ The installation process of the latest version of the Interpreting and Checking 
 Please, note that if you are not provided with the Data Collection Framework (DCF) credentials, it is still possible to download catalogues by using the OpenAPI function. Otherwise, use the offline version of the catalogue (downloadable from [here](https://github.com/openefsa/catalogue-browser/wiki/Offline-Mode) in '.ecf' extension) which can be imported locally in the browser.
 Once the MTX (FoodEX2 Matrix) catalogue has been downloaded or imported, make sure that it is correctly opened by checking its name just below the main menu as shown in the figure below:
 
-   ![](images/1.png)
+   ![](images/mtx.jpg)
 
 2. From the main menu click on 'tools' and select the **Download and Install ICT** option.
 
