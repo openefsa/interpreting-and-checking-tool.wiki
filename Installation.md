@@ -1,29 +1,28 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-The decoding tool has been completely redesigned to fit his big brother, the Catalogue browser. In fact, unlike previous versions, which saw the tool as a volatile element compared to the browser, with the latest one, namely 1.2.5, the tool has become an add-on for the EFSA's Catalogues browser. This means that the main program shares parts of it with the tool which will use them for performing decodifications of the FoodEx2 code.
-	
-In order to install the tool correctly, please ensure that you have installed the Catalogue browser on your computer (refer to [Requirements](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Requirements) section for more information) and follow the instructions below:
+The installation process of the latest version of the Interpreting and Checking tool has been improved to require less input from the user. After checking that both Microsoft Excel® and the Catalogue browser (minimum version required is 1.2.6) are installed on your computer, the following steps should be performed in order to correctly install the tool:
 
-1. Open the Catalogue Browser and download the latest version of the MTX(FoodEx2 Matrix) catalogue (**currently it is the only catalogue compatible with the Interpreting and checking tool**).
-Be sure that the catalogue was correctly opened by checking its name into the main label page. 
+1. Launch the Catalogue Browser and then open (or download it if it doesn't appear on the list of local catalogues) the latest version of the **MTX (FoodEx2 Matrix)** catalogue.
+Please, note that if you are not provided with the Data Collection Framework (DCF) credentials, it is still possible to download catalogues by using the OpenAPI function. Otherwise, use the offline version of the catalogue (downloadable from [here](https://github.com/openefsa/catalogue-browser/wiki/Offline-Mode) in '.ecf' extension) which can be imported locally in the browser.
+Once the MTX (FoodEX2 Matrix) catalogue has been downloaded or imported, make sure that it is correctly opened by checking its name just below the main menu as shown in the figure below:
 
    ![](images/1.png)
 
-2. From the main menu click on “tools” and select the **Download and Install ICT** option. 
+2. From the main menu click on 'tools' and select the **Download and Install ICT** option.
 
    ![](images/2.png)
 
 3. This command will generate a prompt message which will ask to continue or not with the installation of the tool.
 
-   **Note that in this step it is required to have an Internet connection so to download the tool zip file from the GitHub platform.**
+   **Note that in this step it is required to have an Internet connection so to download the tool from the GitHub platform.**
 
    ![](images/3.png)
 
-4. By clicking the ok button we continue with the installation process. A download of the tool from the GitHub platform followed by the extraction and then the set up of all the files inside the main folder is performed by the catalogue browser.
+4. If 'Yes' is clicked then the installation process will start by firstly downloading the tool from the GitHub followed by the extraction and the setup of all the files inside the Catalogue browser's main folder .
 
    ![](images/4.png)
 
-5. Now we have everything ready! It will be possible to notice two additional buttons under the tools menu: the **Update ICT db** and the **Launch ICT** (refer to the [Catalogue Browser guide](https://github.com/openefsa/catalogue-browser/wiki) for more information). 
+5. Now we have everything ready! Click on the **Tools** drop-down list on the main menu of the Catalogue browser and then select the **Launch ICT** option for launching the tool (refer to the [Catalogue Browser guide](https://github.com/openefsa/catalogue-browser/wiki) for more information). 
 
    ![](images/7.png)
 
