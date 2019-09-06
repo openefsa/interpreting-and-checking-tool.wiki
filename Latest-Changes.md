@@ -85,3 +85,10 @@ If you want to upgrade now to the latest version available follow these steps:
 * New clear all button, which clean all the data results from the table
 * New information message with an estimation time when trying to decode more then 5000 records.
  
+
+<p align="right">
+   <a href="FAQ">Next</a>
+</p>
+<p align="right">
+   <a href="Latest-Changes">Previous</a>
+</p>
