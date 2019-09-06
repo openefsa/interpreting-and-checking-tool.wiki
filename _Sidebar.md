@@ -5,6 +5,6 @@
 * [General Tips](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/General-Tips)
 * [Installation](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Installation)
 * [First Configuration](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/First-Configuration)
+* [Official Guideline](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Official-Guideline)
 * [Latest changes](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/New-features)
-* [FoodEx2 System](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/FoodEx2-Classification-system)
 * [FAQ](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/FAQ)
