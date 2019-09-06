@@ -6,5 +6,5 @@
 * [Installation](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Installation)
 * [First Configuration](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/First-Configuration)
 * [Official Guideline](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Official-Guideline)
-* [Latest changes](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/New-features)
+* [Latest changes](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Latest-Changes)
 * [FAQ](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/FAQ)
