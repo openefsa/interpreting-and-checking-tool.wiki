@@ -1,6 +1,5 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 * [Home](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki)
-* [Disclaimer](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Disclaimer)
 * [Requirements](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Requirements)
 * [General Tips](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/General-Tips)
 * [Installation](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki/Installation)
