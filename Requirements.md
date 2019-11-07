@@ -12,5 +12,5 @@
    <a href="General-Tips">Next</a>
 </p>
 <p align="right">
-   <a href="Disclaimer">Previous</a>
+   <a href="Home">Previous</a>
 </p>
