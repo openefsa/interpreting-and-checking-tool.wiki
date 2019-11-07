@@ -11,6 +11,10 @@
 * [The FoodEx2 classification system and guidance on its harmonised use [Part 1, 26/09/2018]](https://www.youtube.com/watch?v=yicnB90Lx9s)
 
 
+
+_Please note that the light bulb icon (:bulb:), next to the link, identifies the latest updated version of the specified guide._
+
+
 <p align="right">
    <a href="Latest-Changes">Next</a>
 </p>
