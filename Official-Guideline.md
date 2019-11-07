@@ -1,9 +1,10 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-For further information on the EFSA's Catalogue browser and the FoodEx2 classification system check:
-* [EFSA's Catalogue browser user guide](https://zenodo.org/record/1407103#.XXIZCeMzaUk)
+# Interpreting and checking tool guideline
+* [Interpreting and Checking tool :bulb:](https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/sp.efsa.2019.EN-1727)
 
-* [Interpreting and Checking tool (not available yet)]()
+# Additional useful links
+* [EFSA's Catalogue browser user guide :bulb:](https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/sp.efsa.2019.EN-1726)
 
 * [The FoodEx2 classification system and guidance on its harmonised use [Part 2, 03/10/2018]](https://www.youtube.com/watch?v=xj9donllXgA)
 
