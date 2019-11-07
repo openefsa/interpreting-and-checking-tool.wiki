@@ -6,5 +6,5 @@ Note that this program is an add-on of the EFSA's Catalogue Browser which must b
 
 
 <p align="right">
-   <a href="Disclaimer">Next</a>
+   <a href="Requirements">Next</a>
 </p>
