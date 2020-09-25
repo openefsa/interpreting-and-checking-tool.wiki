@@ -1,5 +1,15 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
+### version 1.2.8
+
+* New progress bar
+* Fixed bug when encoding big amount of records
+* Updated BR-engine jar file
+* Added internal rule which removes same facets added more than once in category
+* Other small changes and optimisations
+
+***
+
 ### version 1.2.7
 
 * Fixed various bugs related with some variables which were not updated in loop resulting on showing previous base term information
@@ -40,6 +50,7 @@ If you want to upgrade now to the latest version available follow these steps:
 * Auto download the ICT if trying to press the Install ICT button from the Catalogue browser (note that the zip file and the ICT folders should not be present into the main folder of the Catalogue browser)
 * New ability to launch the ICT from the Catalogue browser
 * Password protection for macros (please contact data.collection@efsa.europa.eu if you need the password for modifying the content of the macros).
+
 ***
 
 ### version 1.2.4
