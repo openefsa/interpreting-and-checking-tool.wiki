@@ -23,6 +23,8 @@
 * The UI is now refreshing only when the term analysis is finished (better performance)
 * Other performance improvements
 
+***
+
 ### version 1.2.6
 
 * Fixed a bug in which the same base term code was reused for all records (only when deprecated code was present)
@@ -41,6 +43,8 @@ If you want to upgrade now to the latest version available follow these steps:
     </h6>
 
 </blockquote>
+
+***
 
 ### version 1.2.5
 * Added the ability to install the Interpreting and Checking tool directly from the Catalogue browser
