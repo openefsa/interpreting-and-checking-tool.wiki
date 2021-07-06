@@ -1,5 +1,13 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
+### version 1.2.9
+* Show full facet category label in the interpretation field
+* Fix text interpretation miss-alignment with catalogue browser
+* Removed useless descriptor checks and loops on VBA as already done from BRs (should improve the speed)
+* Update business rules engine in order to be aligned with the catalogue browser
+
+***
+
 ### version 1.2.8
 
 * New progress bar
